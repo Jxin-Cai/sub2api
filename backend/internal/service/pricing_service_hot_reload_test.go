@@ -11,6 +11,7 @@ import (
 	"time"
 
 	"github.com/Wei-Shaw/sub2api/internal/config"
+	"github.com/Wei-Shaw/sub2api/internal/domain"
 	"github.com/stretchr/testify/require"
 )
 
@@ -282,7 +283,7 @@ func TestEnsureRemotePricingCurrent_RefreshesStaleCatalog(t *testing.T) {
 
 	require.NoError(t, svc.EnsureRemotePricingCurrent())
 
-	require.Contains(t, svc.ListModelNamesByProvider("openai"), "gpt-6.1-sol")
+	require.Contains(t, svc.ListModelNamesForPlatform(domain.PlatformSpec{LiteLLMProvider: "openai"}), "gpt-6.1-sol")
 	require.Equal(t, hash, svc.localHash)
 }
 
@@ -298,7 +299,7 @@ func TestEnsureRemotePricingCurrent_SkipsDownloadWhenHashMatches(t *testing.T) {
 
 	require.NoError(t, svc.EnsureRemotePricingCurrent())
 
-	require.NotContains(t, svc.ListModelNamesByProvider("openai"), "should-not-load")
+	require.NotContains(t, svc.ListModelNamesForPlatform(domain.PlatformSpec{LiteLLMProvider: "openai"}), "should-not-load")
 	require.Contains(t, svc.pricingData, "remote-model")
 }
 
@@ -314,5 +315,5 @@ func TestEnsureRemotePricingCurrent_DownloadsWhenHashFetchFails(t *testing.T) {
 
 	require.NoError(t, svc.EnsureRemotePricingCurrent())
 
-	require.Contains(t, svc.ListModelNamesByProvider("openai"), "gpt-6.1-sol")
+	require.Contains(t, svc.ListModelNamesForPlatform(domain.PlatformSpec{LiteLLMProvider: "openai"}), "gpt-6.1-sol")
 }
