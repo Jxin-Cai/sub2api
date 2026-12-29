@@ -190,6 +190,16 @@
 <td><a href="https://modelgo.ai/?utm_source=sub2api&utm_medium=sponsorship&utm_content=readme&campaign_id=sub2api&ad_group_id=readme">ModelGo</a> 是一站式 AI 模型聚合平台，一个 API Key 即可调用 Claude、GPT、Gemini、DeepSeek 等热门模型和图片、语音、视频最新多模态模型。兼容 OpenAI 和 Anthropic 协议，无缝接入 Claude Code、Codex、Cursor 等工具。服务可用性 99.99%，并提供 7×24 小时技术支持。调用费用逐笔可查，提供可视化看板，支持预算与消费上限管理。🎁注册即享 5 折 DeepSeek V4.1 Flash 1214最新版，首次充值最高还可享 25 美元奖励。</td>
 </tr>
 
+<tr>
+<td width="180"><a href="https://apione.ai/?source=sub2api"><img src="assets/partners/logos/apione.png" alt="APIONE" width="150"></a></td>
+<td>感谢 <a href="https://apione.ai/?source=sub2api">APIONE</a> 对本项目的赞助！还在为模型掺水、提示词注入、上游不稳定而烦恼？APIONE 坚持 0 掺水、0 注入，支持 Claude、GPT、Gemini 等主流模型，兼容 Claude Code、Codex 等 AI 编程工具。欢迎各大中转站接入上游，提供专属代理价格，量大更优惠！</td>
+</tr>
+
+<tr>
+<td width="180"><a href="https://www.voyageage.com/register?aff=YKAVXFXU254M"><img src="assets/partners/logos/voyageage.jpg" alt="VoyageAge" width="150"></a></td>
+<td><a href="https://www.voyageage.com/register?aff=YKAVXFXU254M">VoyageAge</a> —— 一个 API，更多模型，更低成本。VoyageAge 通过兼容 OpenAI 的 API，为开发者、团队和 AI 初创企业提供主流 AI 模型的统一接入。享受极具竞争力的按量付费价格、透明的用量追踪，以及首次充值 95 折优惠。<a href="https://www.voyageage.com/register?aff=YKAVXFXU254M">立即注册 VoyageAge</a></td>
+</tr>
+
 </table>
 
 </details>
